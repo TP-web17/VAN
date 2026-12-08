@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b18">
+  <meta name="description" content="Um recadinho roxo e preto para Isabelly.">
+  <title>Pra Isabelly, minha Vanellope ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="background" aria-hidden="true">
+    <span class="glow glow--one"></span><span class="glow glow--two"></span><span class="glow glow--three"></span>
+    <span class="spark spark--one">✳</span><span class="spark spark--two">♡</span><span class="spark spark--three">✧</span><span class="spark spark--four">✦</span>
+  </div>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand__heart">♡</span><span>uma coisinha<br>pra Isabelly</span></a>
+    <span class="topbar__note">roxo & preto, do jeitinho que você ama</span>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="title">
+      <div class="hero__text reveal">
+        <p class="eyebrow"><span></span>FEITO PRA VOCÊ</p>
+        <p class="hero__hello">Oi, Isabelly <span>♡</span></p>
+        <h1 id="title">Você é a<br><em>minha Vanellope.</em></h1>
+        <p class="hero__intro">Fiz esse cantinho roxo e preto pra você. E coloquei a Vanellope também, porque sei que você ama ela.</p>
+        <a class="button" href="#fotos">Olha só <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero__art reveal">
+        <span class="hero__orbit hero__orbit--one" aria-hidden="true">♡</span><span class="hero__orbit hero__orbit--two" aria-hidden="true">✦</span>
+        <figure class="hero-photo">
+          <span class="hero-photo__label">SUGAR RUSH · PRINCESA</span>
+          <img src="https://d23.com/app/uploads/2015/07/vanellope-gallery-01.jpg" alt="Vanellope von Schweetz em uma cena de Detona Ralph" fetchpriority="high">
+          <figcaption><span>minha Vanellope</span><b>♡</b></figcaption>
+        </figure>
+        <span class="hero__caption">princesa da corrida <b>✳</b></span>
+      </div>
+      <a class="scroll-cue" href="#fotos" aria-label="Rolar até as imagens"><span></span></a>
+    </section>
+
+    <section class="gallery" id="fotos" aria-labelledby="gallery-title">
+      <div class="gallery__heading reveal">
+        <p class="eyebrow"><span></span>ELA, A NOSSA PRINCESA</p>
+        <h2 id="gallery-title">Um pouquinho de<br><em>Vanellope pra você.</em></h2>
+        <span class="gallery__sticker" aria-hidden="true">SUGAR<br>RUSH!</span>
+      </div>
+      <div class="gallery__grid">
+        <figure class="photo-card photo-card--one reveal"><div class="photo-card__image"><img src="https://d23.com/app/uploads/2015/07/vanellope-gallery-02.jpg" alt="Vanellope em uma cena divertida do filme" loading="lazy"></div><figcaption>essa figura ♡</figcaption></figure>
+        <figure class="photo-card photo-card--two reveal"><div class="photo-card__image"><img src="https://d23.com/app/uploads/2015/07/vanellope-gallery-04.jpg" alt="Vanellope no mundo colorido de Sugar Rush" loading="lazy"></div><figcaption>minha princesa</figcaption></figure>
+        <figure class="photo-card photo-card--three reveal"><div class="photo-card__image"><img src="https://d23.com/app/uploads/2015/07/vanellope-gallery-06.jpg" alt="Vanellope pronta para correr" loading="lazy"></div><figcaption>do jeitinho dela ✦</figcaption></figure>
+      </div>
+      <p class="image-credit">Imagens de <a href="https://d23.com/gallery/characters-disney-animation-wreck-it-ralph-vanellope-von-schweetz/" target="_blank" rel="noreferrer">D23 / Disney</a></p>
+    </section>
+
+    <section class="letter-section" id="cartinha" aria-labelledby="letter-title">
+      <div class="letter-intro reveal"><p class="eyebrow"><span></span>AGORA, UM RECADO MEU</p><h2 id="letter-title">Isabelly,</h2><span class="letter-intro__heart">♡</span></div>
+      <article class="letter reveal">
+        <span class="letter__seal" aria-hidden="true">✦</span>
+        <p>Eu gosto muito de você. Do seu jeito, da sua companhia e de como é bom ter você por perto.</p>
+        <p>Às vezes eu não falo essas coisas tão bem, então fica aqui, escrito: você é muito especial pra mim.</p>
+        <div class="letter__signoff"><span>com carinho,</span><strong>seu menino ♡</strong></div>
+        <button class="kiss-button" type="button" id="kiss-button"><span aria-hidden="true">♡</span> um beijo pra você</button>
+      </article>
+    </section>
+  </main>
+  <footer class="footer"><span>feito pra Isabelly, com amor</span><span>♡</span><a href="#inicio">voltar ao começo ↑</a></footer>
+  <div class="hearts" aria-hidden="true"></div>
+  <div class="toast" role="status" aria-live="polite">beijo enviado, minha Vanellope ♡</div>
+</body>
+</html>
